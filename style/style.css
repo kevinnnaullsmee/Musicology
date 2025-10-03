@@ -1,0 +1,286 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #333;
+  line-height: 1.6;
+}
+
+.header {
+  background: rgb(44, 44, 44);
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 4rem;
+}
+.header img {
+  max-height: 60px;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 3rem 5rem;
+  background: url('../images/background.png') no-repeat center center;
+  background-size: cover;
+  color: #fff;
+  min-height: 90vh;
+}
+.hero-text {
+  max-width: 50%;
+}
+.hero-text h1 {
+  font-size: 8rem;
+}
+.hero-text p {
+  margin: 1rem 0;
+  font-size: 27px;
+  line-height: 1.6;
+  max-width: 500px;
+  color: #ddd; /
+}
+.btn { 
+  font-family: 'Oswald', sans-serif;
+  background: #ff6600;
+  color: #fff;
+  padding: 0.8rem 1.5rem;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 3px;
+}
+.hero-img img {
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+
+.tour {
+  background: #ff6600;
+  text-align: center;
+  padding: 6rem 2rem;
+  color: #fff;
+}
+.tour h2{
+    font-size: 70px;
+    font-family: 'Oswald', sans-serif;
+}
+.tour > p {
+  max-width: 700px;
+  margin: 1rem auto 0;
+  font-size: 25px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+.pricing h2{
+    font-size: 70px;
+    font-family: 'Oswald', sans-serif;
+}
+.pricing > p {
+  max-width: 700px;
+  margin: 1rem auto 0;
+  font-size: 25px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+.tour-cards {
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+  margin-top: 5rem;
+}
+.tour-cards .card {
+  background: rgb(44, 44, 44);
+  color: #fff;
+  width: 350px;
+}
+.tour-cards .card p {
+  font-size: 20px;       
+  line-height: 1.4;
+  margin: 0.5rem auto 1rem;
+  text-align: center;    
+}
+.tour-cards img {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+
+.pricing {
+  background: rgb(44, 44, 44);
+  color: #fff;
+  text-align: center;
+  padding: 6rem 2rem;
+}
+.pricing-cards {
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+  margin-top: 5rem;
+}
+.price-card {
+  background: #ff6600;
+  padding: 1.5rem;
+  border-radius: 8px;
+  width: 350px;
+}
+.pricing-cards .price-card p {
+  font-size: 20px;    
+  line-height: 1.4;
+  margin: 0.5rem auto 1rem;
+  text-align: center;    
+}
+.price-card .icon img {
+ max-height: 180px;
+ margin-top: 40px;
+}
+.price-card h3 {
+  margin: 1rem 0;
+  font-size: 30px;
+}
+.price {
+  font-size: 20px;
+  display: block;
+  margin-top: 1rem;
+  font-weight: bold;
+  background: rgb(44, 44, 44);
+  padding: 1rem;
+  border-radius: 5px;
+}
+
+
+.footer {
+  background: #ff6600;
+  color: #fff;
+  text-align: center;
+  padding: 2.5rem;
+  font-size: 0.9rem;
+}
+@media (max-width: 992px) {
+  .hero {
+    flex-direction: column;   
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+  .hero-text {
+    max-width: 100%;
+  }
+  .hero-text h1 {
+    font-size: 2.5rem;
+  }
+  .hero-img img {
+    max-width: 300px; 
+    margin-top: 1.5rem;
+  }
+
+  .tour h2 {
+    font-size: 50px;
+  }
+  .tour-cards {
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+  .tour-cards .card {
+    width: 45%; 
+  }
+  .tour-cards img {
+    max-width: 80%;
+    margin: 0 auto;
+    display: block;
+  }
+
+  .pricing h2 {
+    font-size: 50px;
+  }
+  .pricing-cards {
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+  .price-card {
+    width: 45%; 
+  }
+  .price-card .icon img {
+    max-height: 140px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .header {
+    padding: 1rem 2rem;
+  }
+  .header img {
+    max-height: 45px;
+  }
+
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+  .hero-text p {
+    font-size: 14px;
+  }
+  .hero-img img {
+    max-width: 220px;
+  }
+
+  .tour h2 {
+    font-size: 35px;
+  }
+  .tour > p {
+    font-size: 15px;
+    max-width: 90%;
+  }
+  .tour-cards .card {
+    width: 100%; 
+  }
+  .tour-cards img {
+    max-width: 60%;
+  }
+
+  .pricing h2 {
+    font-size: 35px;
+  }
+  .pricing > p {
+    font-size: 15px;
+    max-width: 90%;
+  }
+  .price-card {
+    width: 100%; 
+  }
+  .price-card .icon img {
+    max-height: 100px;
+  }
+  .price-card p {
+    font-size: 14px;
+  }
+
+  .footer {
+    font-size: 0.8rem;
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .btn {
+    padding: 0.6rem 1.2rem;
+    font-size: 14px;
+  }
+
+  .header img {
+    max-height: 35px;
+  }
+
+  .hero-text h1 {
+    font-size: 1.8rem;
+  }
+
+  .tour h2,
+  .pricing h2 {
+    font-size: 28px;
+  }
+}
